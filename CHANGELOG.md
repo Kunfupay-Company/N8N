@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Fix the codex identifiers for Kunfupay and Kunfupay Trigger to include each node's name.
+
 ## 0.1.2
 
 - Remove unsupported AI tool metadata from the Kunfupay Trigger node.
